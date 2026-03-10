@@ -1,0 +1,10 @@
+O que ainda dá para inserir no projeto (alto valor)
+
+Migração para SQLite (evita inconsistência de CSV e facilita relatórios).
+Hash de senha + política de troca obrigatória no primeiro login.
+Tela de permissões por perfil (granular por ação, não só por módulo).
+Auditoria visual por linha (antes/depois da edição de produto/colaborador).
+Centro de tarefas (pendências: baixa para aprovar, produtos vencendo, plano atrasado).
+Relatórios com filtros salvos (favoritos por usuário).
+Indicadores de tendência (perda semanal/mensal por loja e categoria).
+Backup automático agendado com retenção.

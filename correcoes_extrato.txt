@@ -1,0 +1,27 @@
+correcoes necessarias no projeto
+dashboard
+se observar as imformacoes do lado direito da tela desaparece sem barra de rolagem o ideal seria as informacoes esta de forma ajustada para a visualizacao
+produtos
+na aba produtos vamos fazer algumas mudancas
+-remover valor unitario e custo unitario
+-remover historico de preços/margem
+-remover inventario
+- nao permitir cadastrar um produto que ja esta vencido
+-deveria ter um menu dentro de produtos para o usuario alternar entre as secoes em que ele ira trabalhar
+contendo - entrada = para cadastro de produtos , saida= para a baixa de produtos , plano de acao.
+-se observar temos as opcoes "salvar mestre" e "salvar" o produto deveria ser salvo so uma vez ao cadastrar e assim ja estaria com todas as informacoes .
+-em baixa
+-produto selecionado = deveria ter um select para selecionar o produto que deseja dar baixa
+-eliminar a necessidade de fotos so se for realmente necessario.
+plano de acao
+- incerir a lista de prodtos que precisa de atencao
+-selecionar a loja para mostrar somente daquela loja
+relatorios
+- melhorar o layout desta pagina
+- os menus dentro desta pagina deveriam estar mais bem posicionados em relacao a pagina
+-sobra muito espaco que nao e utilizado pra ver o relatorio vc tem que apertar em vizualizar
+sendo que o ideal seria Ex : ao clicar em produtos abaixo ja aparecer todos os produtos cadastrados na respectiva loja , ai sim mais embaixo os botoes atualizar dados , imprimir , salvar pdf , exportar excel. sem a necessidade de abrir uma nova tela isso deve se aplicar as demais abas tbm.
+painel master
+- se observar temos a funcao cadastrar usuarios e cadastra colaboradores porem deveria ser uma so ao cadastrar um colaborador ja definir se e admin gerente ou user ou seja ja ter esta opcao para ser definida na hora do cadastro
+-quando instalamos o app ele cria altomaticamente dentro da raiz a pasta matriz junto com o usuario padrao ate ai otimo mas se o cliente quiser editar esta pasta para colocar o nome da matriz dele ja mostra erro como mostra na imagem ou seja a matriz e criada mas o cliente nao consegue editar
+nao se esqueca de todas as vezes que fazer atualizacoes no projeto atualizar tbm o sobre e help
